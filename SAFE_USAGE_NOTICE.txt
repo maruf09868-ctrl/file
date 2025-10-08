@@ -1,0 +1,8 @@
+IMPORTANT - Read before using:
+
+This project is a template for hosting server-side logic privately so that clients
+cannot directly access your source code. It is NOT a tool to hide or obfuscate
+behavior that would violate third-party websites' terms of service or laws.
+
+By using this template you confirm you will not deploy it to perform unauthorized
+or harmful automation.
